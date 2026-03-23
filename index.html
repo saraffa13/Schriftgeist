@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schriftgeist — Zeitloser Luxus, von Hand geschaffen</title>
+  <meta name="description" content="Luxury wedding stationery for couples that value design over trend. Calligraphy, live events, and custom projects by Purvi." />
+  <meta name="theme-color" content="#1a0a2e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="quill-svg" viewBox="0 0 60 60" width="60" height="60">
+        <path d="M30 5 L35 25 L30 55 L25 25 Z" fill="none" stroke="#c9a96e" stroke-width="1.5" />
+        <circle cx="30" cy="30" r="3" fill="#c9a96e" opacity="0.6" />
+      </svg>
+      <p class="loader-text">Schriftgeist</p>
+    </div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="nav-brand">Schriftgeist</div>
+    <div class="nav-links">
+      <a href="#hero" class="nav-link active" data-section="0">Start</a>
+      <a href="#services" class="nav-link" data-section="1">Leistungen</a>
+      <a href="#wedding" class="nav-link" data-section="2">Hochzeit</a>
+      <a href="#live" class="nav-link" data-section="3">Live Events</a>
+      <a href="#about" class="nav-link" data-section="4">Über uns</a>
+      <a href="#testimonials" class="nav-link" data-section="5">Stimmen</a>
+      <a href="#contact" class="nav-link" data-section="6">Kontakt</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#hero" data-section="0">Startseite</a>
+    <a href="#services" data-section="1">Leistungen</a>
+    <a href="#wedding" data-section="2">Hochzeit</a>
+    <a href="#live" data-section="3">Live Events</a>
+    <a href="#about" data-section="4">Über uns</a>
+    <a href="#testimonials" data-section="5">Stimmen</a>
+    <a href="#contact" data-section="6">Kontakt</a>
+  </div>
+
+  <!-- Content Sections -->
+  <div id="content-overlay">
+
+    <!-- Section 0: Hero -->
+    <section class="content-section active" id="hero">
+      <div class="section-inner hero-inner">
+        <p class="hero-tagline">Luxury wedding stationery for couples that value design over trend</p>
+        <h1 class="hero-title">Zeitloser Luxus,<br/><em>von Hand geschaffen.</em></h1>
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary" data-goto="1">Entdecken</a>
+          <a href="#contact" class="btn btn-outline" data-goto="6">Kontakt</a>
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Section 1: Services Overview -->
+    <section class="content-section" id="services">
+      <div class="section-inner">
+        <h2 class="section-title">Leistungen</h2>
+        <p class="section-subtitle">Jeder Buchstabe erzählt eine Geschichte</p>
+        <div class="services-grid">
+          <div class="service-card" data-goto="2">
+            <div class="service-icon">&#9998;</div>
+            <h3>Hochzeits-Suites</h3>
+            <p>Von Umschlägen und Ehegelübden bis zu Platzkarten und Schildern – jeder Buchstabe trägt eure Liebesgeschichte in Stil und Anmut.</p>
+            <span class="card-link">Mehr erfahren &rarr;</span>
+          </div>
+          <div class="service-card" data-goto="3">
+            <div class="service-icon">&#10022;</div>
+            <h3>Live-Erlebnisse</h3>
+            <p>Verwandelt eure Veranstaltung in ein unvergessliches Erlebnis mit personalisierter Kalligrafie und Gravur vor euren Gästen.</p>
+            <span class="card-link">Mehr erfahren &rarr;</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">&#9830;</div>
+            <h3>Custom Projects</h3>
+            <p>Individuelle Gravuren und Personalisierungen auf verschiedensten Oberflächen – von Glas bis Leder, von Papier bis Metall.</p>
+            <span class="card-link">Anfragen &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Wedding -->
+    <section class="content-section" id="wedding">
+      <div class="section-inner">
+        <h2 class="section-title">Hochzeits-Suites & Schilder</h2>
+        <p class="section-subtitle">Eure Liebesgeschichte in jedem Detail</p>
+        <div class="wedding-grid">
+          <div class="wedding-item">
+            <div class="wedding-item-icon">&#9993;</div>
+            <h4>Einladungen</h4>
+            <p>Handgeschriebene Einladungskarten, die den ersten Eindruck eures besonderen Tages unvergesslich machen.</p>
+          </div>
+          <div class="wedding-item">
+            <div class="wedding-item-icon">&#9745;</div>
+            <h4>Platzkarten</h4>
+            <p>Elegante Namenskarten, die jedem Gast das Gefühl geben, persönlich willkommen zu sein.</p>
+          </div>
+          <div class="wedding-item">
+            <div class="wedding-item-icon">&#9776;</div>
+            <h4>Menükarten</h4>
+            <p>Wunderschön gestaltete Menükarten, die eure kulinarische Reise stilvoll begleiten.</p>
+          </div>
+          <div class="wedding-item">
+            <div class="wedding-item-icon">&#9881;</div>
+            <h4>Beschilderung</h4>
+            <p>Von Willkommensschildern bis Wegweisern – jedes Schild wird zum Kunstwerk.</p>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="#contact" class="btn btn-primary" data-goto="6">Anfrage stellen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Live Events -->
+    <section class="content-section" id="live">
+      <div class="section-inner">
+        <h2 class="section-title">Live-Erlebnisse & Personalisierung</h2>
+        <p class="section-subtitle">Kalligrafie zum Anfassen und Erleben</p>
+        <div class="live-content">
+          <div class="live-description">
+            <p class="live-text">Stellt euch vor: Eure Gäste beobachten fasziniert, wie ihre Namen in eleganter Schrift auf edle Objekte fließen. Live-Kalligrafie verwandelt jede Veranstaltung in ein unvergessliches Erlebnis.</p>
+            <ul class="live-features">
+              <li>Personalisierte Gravuren auf Glas, Leder & mehr</li>
+              <li>Live-Kalligrafie bei Hochzeiten & Events</li>
+              <li>Firmenveranstaltungen & Produktlaunches</li>
+              <li>Café-Events & Pop-up Erlebnisse</li>
+            </ul>
+          </div>
+          <div class="live-highlight">
+            <blockquote>
+              „Die Gäste waren begeistert! Jeder wollte seinen Namen in Kalligrafie sehen."
+              <cite>— Pia Schneider</cite>
+            </blockquote>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="#contact" class="btn btn-primary" data-goto="6">Event anfragen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: About -->
+    <section class="content-section" id="about">
+      <div class="section-inner">
+        <h2 class="section-title">Über Schriftgeist</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p class="about-greeting">Hallo, ich bin Purvi</p>
+            <p class="about-role">Ingenieurin & Kalligrafiekünstlerin</p>
+            <p>Schriftgeist entstand als kreative Zuflucht – ein Ort, an dem Langsamkeit, Tiefe und Berührung mehr zählen als Geschwindigkeit. Jedes Werk ist eine Einladung, innezuhalten und die Schönheit handgeschriebener Worte zu spüren.</p>
+            <p class="about-quote"><em>„Manche Worte müssen gefühlt werden, bevor man sie gelesen hat."</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Testimonials -->
+    <section class="content-section" id="testimonials">
+      <div class="section-inner">
+        <h2 class="section-title">Stimmen</h2>
+        <p class="section-subtitle">Was unsere Kunden sagen</p>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">„Die Gäste waren begeistert! Jeder wollte seinen Namen in Kalligrafie sehen. Ein absolutes Highlight unseres Café-Events."</p>
+            <p class="testimonial-author">— Pia Schneider</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">„Das handgravierte Parfümflakon war das perfekte Geschenk. Die Liebe zum Detail ist unglaublich – ein echtes Kunstwerk."</p>
+            <p class="testimonial-author">— Franz Bruckbauer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact -->
+    <section class="content-section" id="contact">
+      <div class="section-inner">
+        <h2 class="section-title">Kontakt</h2>
+        <p class="section-subtitle">Lasst uns eure Geschichte schreiben</p>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-label">Telefon</span>
+              <a href="tel:+4915563939138">+49 155 6393 9138</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">E-Mail</span>
+              <a href="mailto:Schriftgeist@gmail.com">Schriftgeist@gmail.com</a>
+            </div>
+            <div class="contact-social">
+              <a href="https://www.instagram.com/schriftgeist" target="_blank" rel="noopener" class="social-link">Instagram</a>
+              <a href="https://www.tiktok.com/@schriftgeist" target="_blank" rel="noopener" class="social-link">TikTok</a>
+              <a href="https://www.youtube.com/@Schriftgeist" target="_blank" rel="noopener" class="social-link">YouTube</a>
+              <a href="https://www.facebook.com/profile.php?id=61577611119550" target="_blank" rel="noopener" class="social-link">Facebook</a>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contact-form">
+              <input type="text" placeholder="Name" required />
+              <input type="email" placeholder="E-Mail" required />
+              <select>
+                <option value="">Art der Anfrage</option>
+                <option value="wedding">Hochzeits-Suite</option>
+                <option value="live">Live Event</option>
+                <option value="custom">Custom Project</option>
+                <option value="other">Sonstiges</option>
+              </select>
+              <textarea placeholder="Eure Nachricht..." rows="4"></textarea>
+              <button type="submit" class="btn btn-primary">Nachricht senden</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Section Indicators -->
+  <div class="section-dots" id="section-dots">
+    <button class="dot active" data-section="0" aria-label="Start"></button>
+    <button class="dot" data-section="1" aria-label="Leistungen"></button>
+    <button class="dot" data-section="2" aria-label="Hochzeit"></button>
+    <button class="dot" data-section="3" aria-label="Live Events"></button>
+    <button class="dot" data-section="4" aria-label="Über uns"></button>
+    <button class="dot" data-section="5" aria-label="Stimmen"></button>
+    <button class="dot" data-section="6" aria-label="Kontakt"></button>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.162.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.162.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
